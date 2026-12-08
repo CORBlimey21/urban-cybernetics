@@ -25,6 +25,11 @@ from urban_cybernetics.canonical_validation.desouza_figure9 import (
 
 ROOT = Path(__file__).resolve().parents[2]
 SUMMARY = ROOT / "data/validation/desouza_figure9a_equal_comparison_summary_v1.json"
+requires_archived_summary = pytest.mark.skipif(
+    not SUMMARY.is_file(),
+    reason="Historical comparison summary is external to v2; see the reproduction guide.",
+)
+
 
 
 @lru_cache(maxsize=1)
@@ -77,6 +82,7 @@ def test_equal_service_and_post_change_queue_behaviour_are_preserved() -> None:
     assert result.eligible_queue_l2[-1] == 0
 
 
+@requires_archived_summary
 def test_equal_reference_integrity_and_metrics_are_fixed() -> None:
     summary = json.loads(SUMMARY.read_text(encoding="utf-8"))
 
@@ -93,6 +99,7 @@ def test_equal_reference_integrity_and_metrics_are_fixed() -> None:
     assert summary["series"]["G2"]["rmse_vehicles"] == pytest.approx(1.3664632472628822)
 
 
+@requires_archived_summary
 def test_material_difference_has_read_only_audit_without_mutation() -> None:
     summary = json.loads(SUMMARY.read_text(encoding="utf-8"))
     audit = summary["read_only_first_divergence_audit"]

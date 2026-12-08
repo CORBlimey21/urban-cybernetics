@@ -1,0 +1,24 @@
+{
+  "site": "FHWA NGSIM I-80 eastbound, Emeryville, 13 April 2005",
+  "period_roles": {
+    "1600": "development and geometry diagnostics only",
+    "1700": "parameter calibration",
+    "1715": "held-out conditional evaluation, a consecutive same-day period"
+  },
+  "trajectory_clock": "Use archival milliseconds and period-local frame clocks; preserve independently extracted period namespaces. Do not join vehicles across files or gaps.",
+  "candidate_mainline_cuts_ft": [950, 1100, 1250, 1400, 1550],
+  "fallback_rule": "If any documented ramp/shoulder stream intersects the candidate, move the first cut downstream of the last occupied ramp/shoulder position from development and calibration, rounded up to the next existing candidate cut; require at least two interior cuts.",
+  "qualify": {
+    "required": "All six mainline lanes, no included ramps or shoulder entries/exits, no duplicate sample keys, and no fabricated paths.",
+    "sample_operator": "Front centre. Linear interpolation only between adjacent 0.1 s samples; reject an individual crossing if missing or multiply ambiguous. Count signed crossings for observed conservation, but use positive unambiguous through crossings for loading.",
+    "steady_window_s": [240, 660],
+    "simulation_stop_s": 720,
+    "ledger_rule": "The absolute cumulative difference between measured stock change and signed boundary flux in the analysis window must be no more than the larger of 3 vehicles or 1% of measured inbound crossings, with each residual diagnosed. At most 1% ambiguous/short-gap internal traversals. Both cuts must sustain positive demand, and observed all-lane residence speed below 15 m/s for at least 60 seconds.",
+    "observational_limit": "The official files retain complete tracks preferentially. Inspect occupancy and count ramps at both ends of each recording. Use centre windows after warm-up and before terminal censoring. No proof of population completeness from track-ledger closure alone."
+  },
+  "boundary": "Observed downstream count in fixed 15 s intervals supplies a ceiling on usable terminal opportunities, distributed evenly within each interval. Actual exits require modeled sending and junction/receiving. No direct scored terminal counts, outlet traversal or full-domain stock.",
+  "inputs": "Unambiguous through vehicles enter at first upstream crossing only. Early arrivals before scoring and two initialization variants assess warm-up. No within-domain observations enter the physical engine.",
+  "targets": "Interior count bins (15 s), front-centre time-residence stock by whole interior links (15 s), paired entry-to-interior travel times with explicit censoring. Score window [240,660) s. Free-flow and outlet-constrained point queue baselines share exogenous inputs.",
+  "calibration": "Small grid of wave speed and mainline capacity values, with free-flow speed fixed using only 16:00 developmental observations or a documented engineering prior. Minimise a preweighted interior count and interior stock objective on 17:00. Freeze one parameter vector for both policies.",
+  "sensitivity": "Report common-parameter V2/bounded paired comparison. Check timestep halving and subdivision of a physical link using the same parameters and measurement cuts. Sensitivities are diagnostics, not alternate fits."
+}

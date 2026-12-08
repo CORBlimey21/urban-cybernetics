@@ -1,0 +1,23 @@
+{
+  "research_extract_revision": "eb8bbf2781f4a5c437ea9283901b2df78e6fd135",
+  "research_extract": "https://github.com/NCHRP-BSM-Traffic-Measures/CAT-Data-For-Freeway-Operations",
+  "district_source": "https://pems.dot.ca.gov/",
+  "files": {
+    "external/empirical/CalTrans/d07_text_station_5min_2019_05_01.txt": {
+      "bytes": 182128688,
+      "sha256": "317c0c2d207bae9174a6a313cd4495be82a7f6653ab5cf7c82d0b9b2c7d1e00b"
+    },
+    "external/empirical/CalTrans/d07_text_station_5min_2019_05_08.txt": {
+      "bytes": 182196861,
+      "sha256": "939e3feb9d24448698a326969043f18d7b96a21dc5b2fe0888e6bfa0d54ab723"
+    },
+    "external/empirical/i210/5minData_201905.zip": {
+      "bytes": 29280862,
+      "sha256": "ce53ccf106077e5a9d8cbc76341164bd60c8f7a128d6bc7b0baeabbd16b45219"
+    },
+    "external/empirical/i210/stationData.csv": {
+      "bytes": 13731,
+      "sha256": "d11d7b05d2c2b97a80d5ac19d252187026cd8fa44533e5accca78d39ea5a74d3"
+    }
+  }
+}

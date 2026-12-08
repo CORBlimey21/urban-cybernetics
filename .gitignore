@@ -31,3 +31,20 @@ outputs/
 .idea/
 .obsidian/
 /pet-runs/
+
+# Local Paper I inputs, candidate builds and run output
+/external/de_Souza/
+/external/empirical/
+**/target/
+*.dylib
+*.so
+.env
+.env.*
+/experiments/rust_parity_prototype/high_occupancy_v1/local-runs/
+
+# Rights-managed historical outputs. Use a private scratch tree to reproduce them.
+/data/counts/cordon_counts_2024.csv
+/data/validation/desouza_figure7_comparison_manifest_v1.json
+/data/validation/desouza_figure9a_equal_comparison_summary_v1.json
+/data/validation/desouza_figure9d_asymmetric_comparison_summary_v1.json
+/docs/validation/anaheim_scale_ladder_profile_v1.json

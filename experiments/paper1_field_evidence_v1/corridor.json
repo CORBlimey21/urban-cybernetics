@@ -1,0 +1,19 @@
+{
+  "upstream": "761242",
+  "interior": "772934",
+  "outlet": "772955",
+  "downstream_speed_guard": "716026",
+  "distance_m": [981.6984, 482.8032],
+  "window_local": ["00:00", "05:00"],
+  "score_from": "01:00",
+  "scope": "Conditional HOV-only uncongested count propagation. Historical Table 8-4 row 36 maps Grand–Bonnie and reports no HOV gate. E/O Glendora lies between them by the same absolute postmile system. Disjoint HOV/mainline lanes are supported by the historical detector inventory and the roadway description. The 2023 SUMO network has substantial detector-coordinate offsets and cannot independently certify the precise 2019 gate or cut positions. No ramp count is used. Treat any residual as field-observation/model discrepancy; possible HOV lane exchange is unmeasured.",
+  "outlet_qualification": "Require quality flags and at least 50 mph on the HOV outlet throughout the run. A downstream Sunflower HOV series, when available, must not have qualified speed below 50 mph. Its gaps are reported. This supports a free outlet conditional on observed five-minute conditions; it does not measure continuous receiving or rule out brief disturbances.",
+  "policies": ["legacy_v2", "uc.bounded-open-sending.v1"],
+  "dt_s": 1,
+  "backward_wave_speed_mps": 5,
+  "capacity_veh_per_hour_per_lane": 1800,
+  "speed_calibration": "Median upstream PeMS HOV point speed of strictly qualified bins with positive flow in development scoring windows. Fixed 1800 veh/h and backward speed 5 m/s are engineering assumptions, unidentifiable here.",
+  "targets": ["772934", "772955"],
+  "baseline": "Same observed inflows and time grid, translated by the frozen rounded free-flow lags. Compare over the same bins.",
+  "assumption_check": "If paired observations show cumulative count range beyond theoretical total storage, or a date fails the outlet or complete forcing check, report the failure explicitly. Coverage and gating decisions cannot be tuned on evaluation data."
+}

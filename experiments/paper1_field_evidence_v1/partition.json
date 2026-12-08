@@ -1,0 +1,9 @@
+{
+  "archive": "NCHRP 5minData_201905.zip",
+  "clock": "America/Los_Angeles; five-minute interval-start convention",
+  "development_and_calibration": ["2019-05-01", "2019-05-08"],
+  "reserved_evaluation": ["2019-05-15", "2019-05-22", "2019-05-29"],
+  "selection_rule": "Use the historical Table 8-4 ramp-free candidate segments and dated inventory cross-checks. For a narrow count-propagation evaluation only, select using geometry and May 1/8. Retain all reserved dates and report failures. No fitting or choice using these dates.",
+  "candidate_windows_local": [["00:00", "05:00"], ["12:00", "21:00"]],
+  "score_design": "Use the first hour as warm-up. Freeze a selected window, cuts, assumptions and calibration before inspecting the reserved dates. If geometry fails, report field diagnostics without scoring a kernel fit."
+}

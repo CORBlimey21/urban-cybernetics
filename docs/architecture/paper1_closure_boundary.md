@@ -1,17 +1,13 @@
 # Paper 1 closure boundary
 
-## Status and scope rule
+## Scope
 
-Paper 1 is now in closure mode. The importer is complete for Paper 1 when it
-can deterministically compile the selected experimental networks, retain
+For Paper 1, the importer is designed to deterministically compile the selected experimental networks, retain
 field-level provenance for every behaviour-relevant semantic value, refuse
 unresolved or contradictory executable semantics, and support the common OSM
 constructs actually encountered by those selected networks.
 
-The importer is not intended to support all OSM. New importer functionality
-may be added before Paper 1 only when a selected, pinned experimental network
-demonstrates that the functionality is required for correctness. Speculative
-OSM coverage and unrelated simulator extensions are out of scope.
+The importer is not intended to support all OSM.
 
 ## Current importer contract
 
@@ -67,10 +63,6 @@ future work:
 - inference of real signal phases, timing, or controller logic from OSM;
 - movement-specific saturation-flow calibration without supporting evidence.
 
-The exact remaining importer gaps are therefore case-dependent and not yet
-known. They will be established by the second pinned real export, not guessed
-in advance.
-
 ## Second pinned real unsignalised junction
 
 The second external input has now been supplied as the immutable
@@ -112,7 +104,7 @@ closure.
 
 ## Closed subsystems for Paper 1
 
-The following are finished unless a reproducible correctness defect is found:
+The following are within the Paper 1 scope:
 
 - the frozen loading kernel and canonical event schema;
 - executable/versioned routing architecture;
@@ -129,27 +121,3 @@ Paper 1 will not add V4 service dynamics, driver reaction distributions,
 microscopic startup behavior, new routing-authority experiments, adaptive
 signals, behavioral compliance/churn, governance experiments, emissions,
 multimodal extensions, or another major simulator subsystem.
-
-## Closure sequence
-
-1. Split the current validated branch into coherent commits.
-2. Receive the second pinned real unsignalised junction export.
-3. Run it through source-strict compilation.
-4. Implement only importer gaps genuinely required by that case.
-5. Produce the reviewed executable candidate.
-6. Freeze importer scope.
-7. Define and preregister the final Paper 1 experiment matrix before running
-   it.
-8. Run the final experiments.
-9. Run integrity and falsification checks.
-10. Freeze final evidence and manifests.
-11. Update Methods from the implementation.
-12. Write and finalise Results from frozen evidence.
-13. Finish Discussion and limitations.
-14. Produce final figures and tables.
-15. Tighten the Introduction and Abstract.
-16. Cross-check every manuscript implementation claim.
-17. Submit.
-
-Further scope expansion is rejected unless a required experiment exposes a
-correctness gap.

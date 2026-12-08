@@ -1,0 +1,136 @@
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -12,6 +12,7 @@
+ mod city;
+ mod demand;
+ mod junction;
++mod open_sending;
+ mod physics;
+ mod readiness;
+ mod semantics;
+@@ -127,6 +128,7 @@
+     failed: bool,
+     error: [u8; 160],
+     physics: Vec<LinkPhysics>,
++    open_sending: Vec<open_sending::OpenSendingClock>,
+     nodes: Vec<Junction>,
+     node_by_upstream: Vec<u32>,
+     movement_by_boundary: Vec<u32>,
+@@ -242,6 +244,7 @@
+             failed: false,
+             error: [0; 160],
+             physics: links.iter().map(LinkPhysics::from_declared).collect(),
++            open_sending: Vec::new(),
+             nodes: Vec::new(),
+             node_by_upstream: vec![NONE; nl],
+             movement_by_boundary: vec![NONE; nb as usize],
+@@ -836,7 +839,7 @@
+ pub unsafe extern "C" fn pp_service_mode(e: *mut Engine, mode: u32) -> i32 {
+     unsafe {
+         mutate(e, |e| {
+-            if e.started || e.read_only || mode > 2 {
++            if e.started || e.read_only || !e.open_sending.is_empty() || mode > 2 {
+                 return Err("invalid service mode");
+             }
+             e.gate_aware_service = mode > 0;
+--- a/src/junction.rs
++++ b/src/junction.rs
+@@ -75,6 +75,7 @@
+     ) -> Result<(), &'static str> {
+         if self.started
+             || self.read_only
++            || !self.open_sending.is_empty()
+             || ((incoming.is_empty() || outgoing.is_empty()) && !configs.is_empty())
+             || incoming
+                 .iter()
+@@ -146,6 +147,8 @@
+         }
+         let (n, m) = self.movement_owner[global as usize];
+         self.nodes[n].movements[m].closed = !open;
++        let upstream = self.nodes[n].movements[m].config.upstream;
++        self.sync_open_sending_control(upstream as usize);
+         Ok(())
+     }
+     pub(super) fn signal_open(&mut self, signal: u32, open: bool) -> Result<(), &'static str> {
+@@ -462,6 +465,19 @@
+ }
+ 
+ impl Engine {
++    pub(super) fn uses_open_sending_clock(&self, link: usize) -> bool {
++        let rate = self.physics[link].sending_rate;
++        if !(0.0 < rate && rate < 1.0) {
++            return false;
++        }
++        let node = self.node_by_upstream[link];
++        node == NONE
++            || self.nodes[node as usize].movements.iter()
++                .filter(|m| m.config.upstream as usize == link)
++                .all(|m| !m.closed && m.config.signal == NONE
++                    && m.config.conflict_mask == 0 && m.config.lane_mask == 0)
++    }
++
+     pub(super) fn discharge_signal(&self, up: u32, down: u32) -> Option<bool> {
+         let node = self.node_by_upstream[up as usize];
+         if node == NONE {
+@@ -471,6 +487,14 @@
+             .movements
+             .iter()
+             .find(|m| m.config.upstream == up && m.config.downstream == down)?;
++        if !self.open_sending.is_empty() {
++            let junction = &self.nodes[node as usize];
++            if m.closed || !resources_available(m.config.conflict_mask, &junction.conflict)
++                || !resources_available(m.config.lane_mask, &junction.lanes)
++            {
++                return Some(false);
++            }
++        }
+         if m.config.signal == NONE {
+             None
+         } else {
+--- a/src/service.rs
++++ b/src/service.rs
+@@ -115,6 +115,7 @@
+             p.sending_out = available - available.floor();
+             p.receiving_in = p.receiving_out;
+             p.receiving_integer = p.receiving_in.floor() as u32;
++            self.prepare_open_sending(link, !context.packets.is_empty());
+             if self.gate_aware_service {
+                 self.service_prepared.push(context);
+             }
+@@ -129,7 +130,7 @@
+         });
+     }
+     pub(super) fn finish_service(&mut self, start: usize) {
+-        if !self.gate_aware_service || self.city.is_some() {
++        if !self.gate_aware_service || self.city.is_some() || !self.open_sending.is_empty() {
+             return;
+         }
+         for link in 0..self.links.len() {
+--- a/src/city.rs
++++ b/src/city.rs
+@@ -84,6 +84,7 @@
+                 let available = p.sending_in + (p.sending_rate * control) * 1.0;
+                 p.sending_integer = available.floor() as u32;
+                 p.sending_out = available - available.floor();
++                self.prepare_open_sending(i, true);
+             }
+         }
+         let city = self.city.as_mut().unwrap();
+--- a/src/physics.rs
++++ b/src/physics.rs
+@@ -89,6 +89,7 @@
+         if self.started
+             || self.read_only
+             || link as usize >= self.links.len()
++            || !self.open_sending.is_empty()
+             || backward_lag == 0
+             || !sending.is_finite()
+             || !receiving.is_finite()
+@@ -247,6 +248,7 @@
+                 self.remove_queue_head(p, link as usize)?;
+                 self.emit(p, link, down, QUEUE_EXIT);
+             }
++            self.consume_open_sending(link as usize);
+             self.leave(p, link);
+             if self.decision[p as usize] == 2 {
+                 self.packets[p as usize].status = COMPLETED;

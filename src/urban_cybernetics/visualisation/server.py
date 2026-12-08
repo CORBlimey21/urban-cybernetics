@@ -66,7 +66,7 @@ def create_app(
     )
     app = FastAPI(
         title="Urban Cybernetics V",
-        version="1.0.0",
+        version="2.0.0",
         description="Read-only local API for persisted simulation evidence.",
     )
     app.add_middleware(

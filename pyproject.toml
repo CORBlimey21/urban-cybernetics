@@ -1,6 +1,6 @@
 [project]
 name = "urban-cybernetics"
-version = "1.0.0"
+version = "2.0.0"
 description = "Research framework for cybernetic urban mobility systems"
 requires-python = ">=3.13"
 license = "MPL-2.0"
@@ -37,12 +37,17 @@ visualisation = [
     "uvicorn[standard]>=0.30",
 ]
 
+paper1 = ["pydantic>=2.9"]
+
 [project.scripts]
 uc-visualisation = "urban_cybernetics.visualisation.cli:main"
 
 [build-system]
 requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.package-data]
+"urban_cybernetics.authority_system" = ["native_sources.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

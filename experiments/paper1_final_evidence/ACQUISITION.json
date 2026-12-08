@@ -1,0 +1,349 @@
+{
+  "site": "FHWA NGSIM I-80",
+  "DOI": "10.21949/1504477",
+  "source_total": 4566387,
+  "csv_responses": [
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433100000_1113433160000.csv",
+      "bytes": 171735,
+      "sha256": "7bc0a036ded3cb47867de61e8da3d76972dead531b9c509e0ab461e897f985b1",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433100000+and+global_time+%3C+1113433160000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433160000_1113433220000.csv",
+      "bytes": 2842582,
+      "sha256": "ee0a3bd2ed81fd9da6a506c7d47c14c00e41a158c864a42f21ffe09f9d678e41",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433160000+and+global_time+%3C+1113433220000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433220000_1113433280000.csv",
+      "bytes": 5680250,
+      "sha256": "5a6fc1144ad5228b6cb80412e463fde8dcf284ffa664a63d5e4b5ade6b7e1537",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433220000+and+global_time+%3C+1113433280000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433280000_1113433340000.csv",
+      "bytes": 5147660,
+      "sha256": "e2c3ab138c58f1323829915fc9f17adf508735fcdbc341106d80ca47f63bbdf9",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433280000+and+global_time+%3C+1113433340000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433340000_1113433400000.csv",
+      "bytes": 5257960,
+      "sha256": "6af0c99060b3223bc87be0232ca7114a4a0118e41d7d803280fbdd196bfd1d99",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433340000+and+global_time+%3C+1113433400000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433400000_1113433460000.csv",
+      "bytes": 4716479,
+      "sha256": "14313b1b67fe50bde14d25ae1ba40e188a638c96d5eab096ccaf2856f34d90b4",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433400000+and+global_time+%3C+1113433460000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433460000_1113433520000.csv",
+      "bytes": 4934408,
+      "sha256": "8aedf0c7b09d6e9e28ddd94b86f3c1563153cdfb6e74e19bdfe4fe01a7e6642b",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433460000+and+global_time+%3C+1113433520000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433520000_1113433580000.csv",
+      "bytes": 5177866,
+      "sha256": "b4332ae937a6cc65f62c2921aea9b33594ea7684a9c18f5aff110a4a5325a91f",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433520000+and+global_time+%3C+1113433580000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433580000_1113433640000.csv",
+      "bytes": 5369755,
+      "sha256": "3f3e6d3cc91aae62be6bf41a59918c96861cf67855c742d85c1f18f0d5bb4ea9",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433580000+and+global_time+%3C+1113433640000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433640000_1113433700000.csv",
+      "bytes": 6186116,
+      "sha256": "5235ab9c1771c1dada33b49fb8a62ada7100eba49563e6ef361420d90b960be7",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433640000+and+global_time+%3C+1113433700000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433700000_1113433760000.csv",
+      "bytes": 6091270,
+      "sha256": "5c0b96d7ac558dd58a5712e5e74e48b1bdb9b8a8a9b8225ddc0a76f5dd3318d0",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433700000+and+global_time+%3C+1113433760000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433760000_1113433820000.csv",
+      "bytes": 6849796,
+      "sha256": "a72bb2f3af87f0f4d0b76af7998f47a5c75a70659f0f28eb0be80ace54835b9e",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433760000+and+global_time+%3C+1113433820000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433820000_1113433880000.csv",
+      "bytes": 6212241,
+      "sha256": "ce6f2cadd5bf56eb2afe50eb266ff8bb09b9a8e77e62ec12078961ad4b4948b5",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433820000+and+global_time+%3C+1113433880000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433880000_1113433940000.csv",
+      "bytes": 6608489,
+      "sha256": "2840b9a888e83579f006d6aff7ca0b40bd1629302868d084619abbfeae17d7b4",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433880000+and+global_time+%3C+1113433940000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113433940000_1113434000000.csv",
+      "bytes": 6977923,
+      "sha256": "5a7edc2de674be53751f7a0e24107bdc123f6c58b68e42a6fff010ccdc6253e0",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113433940000+and+global_time+%3C+1113434000000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434000000_1113434060000.csv",
+      "bytes": 5923128,
+      "sha256": "744bc3ade2cddd31dc30cf8ddb728281b7ab821ac40560b42ab6d4428d12f59b",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434000000+and+global_time+%3C+1113434060000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434060000_1113434100000.csv",
+      "bytes": 3076206,
+      "sha256": "3eeda5ff36f9549b034dd2c67b72a43042589496bc3967b208899b089099395e",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434060000+and+global_time+%3C+1113434100000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434100000_1113434160000.csv",
+      "bytes": 836232,
+      "sha256": "9f9c558fb9edcb9bcd774700e8cafc96e75773e70732d4999c9d0f7ba9b71b94",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434100000+and+global_time+%3C+1113434160000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434160000_1113434220000.csv",
+      "bytes": 104,
+      "sha256": "e5d77c3b4d20ea5fdf147ecf81f4d98ead6ea029213a7894a46dff9597dc751d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434160000+and+global_time+%3C+1113434220000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434220000_1113434280000.csv",
+      "bytes": 104,
+      "sha256": "e5d77c3b4d20ea5fdf147ecf81f4d98ead6ea029213a7894a46dff9597dc751d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434220000+and+global_time+%3C+1113434280000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434280000_1113434340000.csv",
+      "bytes": 104,
+      "sha256": "e5d77c3b4d20ea5fdf147ecf81f4d98ead6ea029213a7894a46dff9597dc751d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434280000+and+global_time+%3C+1113434340000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113434340000_1113434400000.csv",
+      "bytes": 104,
+      "sha256": "e5d77c3b4d20ea5fdf147ecf81f4d98ead6ea029213a7894a46dff9597dc751d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113434340000+and+global_time+%3C+1113434400000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113436700000_1113436760000.csv",
+      "bytes": 104,
+      "sha256": "e5d77c3b4d20ea5fdf147ecf81f4d98ead6ea029213a7894a46dff9597dc751d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113436700000+and+global_time+%3C+1113436760000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113436760000_1113436820000.csv",
+      "bytes": 2007016,
+      "sha256": "f7b3ec7d4f94b9bd77feb220066c9bee64fdc2fbbd81515c04217160fce41a41",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113436760000+and+global_time+%3C+1113436820000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113436820000_1113436880000.csv",
+      "bytes": 5444002,
+      "sha256": "0d4a7ded8cd04b5b1516fda0875f28e7a9011c390596c861b06ce981da9857fd",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113436820000+and+global_time+%3C+1113436880000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113436880000_1113436940000.csv",
+      "bytes": 6092546,
+      "sha256": "6de2d73329e55c8342fd968b62f75f960d020af110397daaf621e2e1e63d3add",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113436880000+and+global_time+%3C+1113436940000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113436940000_1113437000000.csv",
+      "bytes": 6193968,
+      "sha256": "39433dcea908c232c4dc76b60e0ad2323de460c92c1083ee8da3d3681e78d20f",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113436940000+and+global_time+%3C+1113437000000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437000000_1113437060000.csv",
+      "bytes": 5926385,
+      "sha256": "94488bacbb04c6cba8b51e2347f650bd72599895ce99720ef84aabaef90b09ad",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437000000+and+global_time+%3C+1113437060000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437060000_1113437120000.csv",
+      "bytes": 7067878,
+      "sha256": "a104885f29cd688a0874caf59afca0c9270a3b422960a7037952fbfbd864276c",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437060000+and+global_time+%3C+1113437120000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437120000_1113437180000.csv",
+      "bytes": 7209607,
+      "sha256": "cc224972dbadd8cf27c4cde3e1f3dd4bc2941070835c9733f5cf1c640cd3138a",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437120000+and+global_time+%3C+1113437180000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437180000_1113437240000.csv",
+      "bytes": 7584028,
+      "sha256": "e201f703c81b5fdd005cad4963df0242efd87563c8bde5d58fc24c2808eaf9ca",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437180000+and+global_time+%3C+1113437240000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437240000_1113437300000.csv",
+      "bytes": 6614930,
+      "sha256": "53bf1de61d83f5e24d11e58d0b20a2cc83e13c8d49a8f9d3214fae428154a873",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437240000+and+global_time+%3C+1113437300000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437300000_1113437360000.csv",
+      "bytes": 6558453,
+      "sha256": "4196544ac1979870d170025f392f37710b77ce9cd790630d3660a20e2222b1f4",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437300000+and+global_time+%3C+1113437360000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437360000_1113437420000.csv",
+      "bytes": 7516569,
+      "sha256": "b500ac309ef83773e771c6d166969906e6247517adc4764e77c5220d6e25f055",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437360000+and+global_time+%3C+1113437420000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437420000_1113437480000.csv",
+      "bytes": 8862813,
+      "sha256": "bae229121cd4a70de51c33686d759a591403ee2950760a146ed1a75918edceea",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437420000+and+global_time+%3C+1113437480000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437480000_1113437540000.csv",
+      "bytes": 10281911,
+      "sha256": "021bdbe9ebfaf784266ecb252df0f90dc1279a1be4d45200643a868ff63c6749",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437480000+and+global_time+%3C+1113437540000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437540000_1113437600000.csv",
+      "bytes": 9576584,
+      "sha256": "c1e2658a6bc44b4bb58b7c8d0c01ca58c9cdc49652e623af6f2512829b92d8a1",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437540000+and+global_time+%3C+1113437600000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437600000_1113437660000.csv",
+      "bytes": 8726255,
+      "sha256": "87a4815e7cf3ab40249a7a1db064543397ebe1405fcf0ab81a22735a631adf26",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437600000+and+global_time+%3C+1113437660000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437660000_1113437720000.csv",
+      "bytes": 8919863,
+      "sha256": "54bf0bcf5041922534c33f62620dbc08b24b762f44b1dc8f13f9a8acf1ac444d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437660000+and+global_time+%3C+1113437720000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437720000_1113437780000.csv",
+      "bytes": 7786517,
+      "sha256": "4cf2b7a241e528c23911d031b26233958fe947f7097e48ee4c5fb22e6bf80fc7",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437720000+and+global_time+%3C+1113437780000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437780000_1113437840000.csv",
+      "bytes": 6869262,
+      "sha256": "be958658efda6a64f222e661d1d0fbb220f04c06be0e804d6c9a451e5a6c639b",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437780000+and+global_time+%3C+1113437840000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437840000_1113437900000.csv",
+      "bytes": 6860342,
+      "sha256": "8129ec453e8137101e79e6fb6d9b97eb6db6c09a1a0971f323e71386d0a1f024",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437840000+and+global_time+%3C+1113437900000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437900000_1113437960000.csv",
+      "bytes": 7887184,
+      "sha256": "165a8d237702add9540e9c33b16260c35a764e60cb901a1b234c8e43e44910f5",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437900000+and+global_time+%3C+1113437960000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113437960000_1113438020000.csv",
+      "bytes": 6914440,
+      "sha256": "524fbba8240e6c901bf4a1b66dee8a751fe098c8512dd9b3ec4c0abb44e31416",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113437960000+and+global_time+%3C+1113438020000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438020000_1113438080000.csv",
+      "bytes": 6405585,
+      "sha256": "1d8e5666e07c3923e6c717f0cf4f4f6a9b5a0c4c120a3aa1cc134094be5eb261",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438020000+and+global_time+%3C+1113438080000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438080000_1113438140000.csv",
+      "bytes": 6414886,
+      "sha256": "df19699a0413c411added91d0f713ae8eef1d0504c8bc24e1e84c8db79b34de8",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438080000+and+global_time+%3C+1113438140000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438140000_1113438200000.csv",
+      "bytes": 8676134,
+      "sha256": "7898dbc6ef667e664591b5ee5276d4f8d16f844466f40432f58a13505d8b2542",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438140000+and+global_time+%3C+1113438200000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438200000_1113438260000.csv",
+      "bytes": 10108620,
+      "sha256": "7f2267a7e7d2f9dbc9c865948741e811a0159346c6232c471c611ff03a4e1fc8",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438200000+and+global_time+%3C+1113438260000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438260000_1113438320000.csv",
+      "bytes": 9341345,
+      "sha256": "cdcf44582eb4ade86df4ea1018a3c1bb34835635f541c87fed027fa7345a5bc9",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438260000+and+global_time+%3C+1113438320000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438320000_1113438380000.csv",
+      "bytes": 8316759,
+      "sha256": "9fadffb70fc977c43d478a2c66a75d114f075a0d61dfebe31da7c39839e8e809",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438320000+and+global_time+%3C+1113438380000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438380000_1113438440000.csv",
+      "bytes": 9031780,
+      "sha256": "dc781c653c5e8695fd290eb1bb9dde820d1b8809c42fe5d20dad4c04b14439c5",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438380000+and+global_time+%3C+1113438440000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438440000_1113438500000.csv",
+      "bytes": 8992286,
+      "sha256": "3239b8d259723995b65c2db16d96dd8557d2fcc7c90e33d0a8192ad70f213fe9",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438440000+and+global_time+%3C+1113438500000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438500000_1113438560000.csv",
+      "bytes": 7976028,
+      "sha256": "055712af8c03b5d69ed89806303889779ab12b86568b2e06a1002d6214c6255f",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438500000+and+global_time+%3C+1113438560000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438560000_1113438620000.csv",
+      "bytes": 4176985,
+      "sha256": "6cef4bcf3a6f675c7d7a6928e9b52c17af19c382daa024308a3de2d673eafe0d",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438560000+and+global_time+%3C+1113438620000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438620000_1113438680000.csv",
+      "bytes": 1492556,
+      "sha256": "d0a23a49b880b32e699ecf0700cbc23456bd659e5ff31b68fc3441bf2530f432",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438620000+and+global_time+%3C+1113438680000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i-80_1113438680000_1113438740000.csv",
+      "bytes": 285172,
+      "sha256": "6f772a8f496bf7b6727e8f3408fde199450978e48b76fd7d79c002f27545b4d3",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=vehicle_id%2Cframe_id%2Ctotal_frames%2Cglobal_time%2Clocal_x%2Clocal_y%2Cv_length%2Cv_class%2Clane_id&%24where=location%3D%27i-80%27+and+global_time+%3E%3D+1113438680000+and+global_time+%3C+1113438740000&%24order=global_time%2Cvehicle_id&%24limit=500000"
+    },
+    {
+      "path": "external/empirical/ngsim/trajectory_export/i80_count.csv",
+      "bytes": 86,
+      "sha256": "a28ce741431fe461f4ef1d477ada321f3ca09cb33eb2be05d1110cbcc7be5a07",
+      "source_url": "https://data.transportation.gov/resource/8ect-6jqj.csv?%24select=count%28%2A%29%2Cmin%28global_time%29%2Cmax%28global_time%29&%24where=location%3D%27i-80%27"
+    }
+  ]
+}

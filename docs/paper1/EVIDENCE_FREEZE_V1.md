@@ -21,5 +21,5 @@ Final verification passed:
 
 The loading kernel and canonical event schema are unchanged. The Cork evidence
 uses synthetic demand and an uncalibrated engineering physical profile. The
-claim qualifications and unsupported/future-work boundaries are frozen in
-`CLAIM_SUPPORT_AUDIT.md`.
+claim qualifications and unsupported/future-work boundaries are recorded at
+`paper1-evidence-freeze-v1`.

@@ -1,0 +1,13 @@
+{
+  "v_mps_engineering_prior": 25,
+  "wave_grid_mps": [3.5, 5, 6.5],
+  "capacity_grid_veh_h_lane": [1600, 1900, 2200],
+  "jam_density": "Capacity in vehicles/s/lane multiplied by (1/v + 1/w), consistent with the triangular fundamental diagram",
+  "objectives": "Mean absolute 15-second interior count error divided by mean calibration count plus mean absolute whole-interior-link residence-stock error divided by mean calibration stock, equal weights",
+  "tie_break": "Grid enumeration order",
+  "primary_dt_s": 0.1,
+  "sensitivity_dt_s": 0.05,
+  "late_start_s": 60,
+  "fit_policy": "corrected V2; freeze before either held-out policy run",
+  "comparison": "Matched physical parameters and measured upstream offered arrivals, conditional outlet, and empty warm-up for both policies. Free-flow baseline uses continuous arrival time plus distance divided by fixed v, with no backpressure."
+}

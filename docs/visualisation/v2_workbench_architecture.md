@@ -60,20 +60,17 @@ control command and is not shown as acknowledged until Python transitions to
 `paused` at a between-tick boundary. Scrubbing turns off follow-live; “Go live”
 returns to the latest sealed scientific state.
 
-## Developer quick-start
+## Local workbench
 
-```bash
-.venv/bin/pip install -e '.[visualisation,dev]'
-cd web
-npm install
-npm run build
-cd ..
-.venv/bin/uc-visualisation serve
+From the repository root with the Python environment activated, use Node.js and npm. The release workbench was built with Node.js 26 on macOS arm64.
+
+```sh
+python -m pip install -c constraints-v2.txt -e '.[visualisation]'
+(cd web && npm ci && npm run build)
+uc-visualisation serve
 ```
 
-Open <http://127.0.0.1:8000>. For split development, run
-`.venv/bin/uvicorn urban_cybernetics.visualisation.server:create_app --factory --reload`
-and `npm run dev` in `web/`.
+Open <http://127.0.0.1:8000>. The API and browser build run on loopback. Keep the workbench on the local machine. The development server allows local run and workspace operations and does not provide production access control. For split development, use `uc-visualisation serve` and `npm run dev` from `web/`, then open the local Vite URL. The developer tests also need `.[dev]`.
 
 Targeted verification:
 

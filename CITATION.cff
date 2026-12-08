@@ -1,21 +1,12 @@
 cff-version: 1.2.0
 message: >-
-  Please cite this software when using Urban Cybernetics. Version 1.0.0 is the
-  archival software release accompanying the Urban Cybernetics paper, with
-  release date 2026-10-02. The related dataset and evidence records were published
-  on 2026-10-02; their DOIs do not identify the software.
-  Cork GraphML dataset (ODbL-1.0; © OpenStreetMap contributors):
-  https://doi.org/10.5281/zenodo.22981344.
-  Paper 1 evidence archive 1.0.0:
-  https://doi.org/10.5281/zenodo.23000309.
-  Project-generated evidence is CC BY 4.0 unless otherwise stated;
-  embedded OpenStreetMap-derived database portions remain ODbL 1.0.
-  Third-party source material not licensed for redistribution is excluded.
+  Please cite the software version used and report its physical profile,
+  sending policy, and execution identity when reporting simulation results.
+  Cite the version-specific software and supporting-evidence records when
+  they are available from the release page.
 type: software
 title: Urban Cybernetics
-version: 1.0.0
-doi: 10.5281/zenodo.23111562
-date-released: "2026-10-02"
+version: 2.0.0
 license: MPL-2.0
 authors:
   - given-names: Cillian
@@ -23,16 +14,12 @@ authors:
     orcid: https://orcid.org/0009-0006-2831-5380
 repository-code: https://github.com/CORBlimey21/urban-cybernetics
 abstract: >-
-  Research software for packet-based traffic loading with explicit network
-  provenance, observations, routing information, and deterministic replay
-  evidence. Includes analytical validation, digitised reference comparisons,
-  junction representation and fractional-service experiments, OSM compiler
-  cases, synthetic demand scaling, and bounded information-routing experiments.
+  Unit-packet traffic loading with independently auditable canonical physical
+  events, provenance-aware network compilation, and research reproduction
+  workflows.
 keywords:
   - traffic simulation
   - link transmission model
-  - urban cybernetics
-  - reproducible research
+  - canonical physical events
   - network provenance
-# No paper citation is declared here.
-# The related DOIs identify supporting data and evidence records.
+  - reproducible research
